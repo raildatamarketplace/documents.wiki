@@ -30,4 +30,4 @@ Often Data Sources vary in their latency depending upon a number of factors (e.g
 ## Failures: Errors in percentage 
 The number of requests that have an error rather than a successful response, over a given time period (e.g. a week, month, etc.)
 
-### Hayden Sutherland
+### Author: Hayden Sutherland
