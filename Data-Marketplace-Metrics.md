@@ -1,5 +1,5 @@
-Data Marketplaces are growing in number and scope of the data sources they contain.
-But what sorts of metrics should a data publisher be aware of before they commit their data source?
+### Data Marketplaces are growing in number and scope of the data sources they contain.
+### But what sorts of metrics should a data publisher be aware of before they commit their data source?
 
 ## Volume: Requests per minute (RPM) in total
 This is the maximum number of requests per specific time period that each data source can cope with (without degrading or failing). 
@@ -30,3 +30,4 @@ Often Data Sources vary in their latency depending upon a number of factors (e.g
 ## Failures: Errors in percentage 
 The number of requests that have an error rather than a successful response, over a given time period (e.g. a week, month, etc.)
 
+### Hayden Sutherland
