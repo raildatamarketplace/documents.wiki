@@ -14,6 +14,6 @@
 # Not yet included / limitations:
 * API Data Product credentials - basic auth, bearer token & OAuth2
 * Mobile device view compatibility
-* Full WCAG2.1AA compatibility
+* WCAG2.1AA compatibility
 
 
