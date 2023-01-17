@@ -1,1 +1,9 @@
-Private Beta (MVP) 5 Jan 2023
+Key functionality:
+1. Admin registration
+2. User registration
+3. Notifications
+
+
+Not yet included / limitations:
+
+
