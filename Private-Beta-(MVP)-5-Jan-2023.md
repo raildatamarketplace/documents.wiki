@@ -12,6 +12,8 @@
 1. API Data Product consumer "try it" request & response
 
 # Not yet included / limitations:
-* API Data Product credentials - basic auth, bearer token & OAuth2 
+* API Data Product credentials - basic auth, bearer token & OAuth2
+* Mobile device view compatibility
+* Full WCAG2.1AA compatibility
 
 
